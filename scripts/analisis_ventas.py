@@ -10,15 +10,15 @@ conteo_productos = {}
 # 3. Procesar los datos (saltamos la primera línea que es el encabezado)
 for linea in lineas[1:]:
     datos = linea.strip().split(',')
-    
+
     # Extraemos los campos (producto es la posición 2, cantidad la 3, precio la 4)
     producto = datos[2]
     cantidad = int(datos[3])
     precio = int(datos[4])
-    
+
     # Calculamos el total
     total_recaudado += (cantidad * precio)
-    
+
     # Contamos cantidades por producto
     if producto in conteo_productos:
         conteo_productos[producto] += cantidad
