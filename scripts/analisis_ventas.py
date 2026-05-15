@@ -40,3 +40,4 @@ print("------------------------------")
 print(f"Ventas totales: ${total_recaudado}")
 print(f"Producto más vendido: {ganador} ({conteo_productos[ganador]} unidades)")
 print("------------------------------")
+# Script revisado y modificado a modo de ejemplo de colaboracion
