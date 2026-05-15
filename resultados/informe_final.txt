@@ -1,0 +1,10 @@
+
+# INFORME DE VALIDACIÓN - PROYECTO VENTAS
+Responsable de revisión: Luis (Simulado por Patricio Elizaincin)
+
+1. ESTRUCTURA: Se verificó la existencia de las carpetas /datos, /scripts y /resultados.
+2. FUNCIONAMIENTO: El script 'analisis_ventas.py' procesa correctamente el archivo CSV sin dependencias externas.
+3. SEGURIDAD: Se incluyó el archivo .gitignore y se utilizó Personal Access Token para el despliegue.
+4. TRAZABILIDAD: Se vincularon los commits con los IDs de Jira correspondientes.
+
+Estado del proyecto: APROBADO PARA ENTREGA.
